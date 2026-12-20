@@ -1,0 +1,7 @@
+#,fault_applied,status_code,total_requests,avg_total_ms,avg_injected_ms
+1,DELAY,200,1,5116,4000
+2,DELAY,,1,5370,4000
+3,NONE,200,17,1058,0
+4,SILENT_DROP,,1,2,0
+5,STATUS_OVERRIDE,503,2,1,0
+6,TCP_RESET,,1,2,0
