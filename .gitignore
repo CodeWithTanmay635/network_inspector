@@ -1,0 +1,47 @@
+# --- Build & Dependency Output Folders ---
+target/
+build/
+out/
+.gradle/
+!.mvn/wrapper/maven-wrapper.jar
+
+# --- Compiled Java & Package Artifacts ---
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+hs_err_pid*
+replay_pid*
+
+# --- IntelliJ IDEA & IDE XML / Workspace Files ---
+.idea/
+*.iws
+*.iml
+*.ipr
+.vscode/
+.settings/
+.project
+.classpath
+
+# --- Environment Variables & Local Secrets ---
+.env
+.env.*
+*.local
+application-local.properties
+application-local.yml
+
+# --- Logs & Temporary Runtime Files ---
+logs/
+*.log
+*.tmp
+*.swp
+*~
+
+# --- OS-Specific Junk (Windows / macOS) ---
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+.github/modernize/java-upgrade/hooks/scripts/recordToolUse.sh
