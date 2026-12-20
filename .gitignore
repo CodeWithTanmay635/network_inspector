@@ -3,6 +3,9 @@ target/
 build/
 out/
 .gradle/
+.m2-repository/
+.mvn-cache/
+.github/modernize/java-upgrade/hooks/
 !.mvn/wrapper/maven-wrapper.jar
 
 # --- Compiled Java & Package Artifacts ---
@@ -33,6 +36,7 @@ application-local.yml
 
 # --- Logs & Temporary Runtime Files ---
 logs/
+Result_*.csv
 *.log
 *.tmp
 *.swp
